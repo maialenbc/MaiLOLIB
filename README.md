@@ -104,7 +104,7 @@ The script writes a folder named after the parameters, with `b`, `w` and `a` for
 instance and a CSV with, for each instance, its `instance_id`, `n`, the values of β and w
 (or α) used, and its indicators.
 
-How the generators work (Section 3 of the paper; functions in `lop.py`):
+How the generators work (functions in `lop.py`):
 
 1. **Base matrix** (`base_matrix`): a_ij drawn from the distribution for i < j,
    a_ji = −a_ij, and each pair tied (a_ij = a_ji = 0) with probability β.
