@@ -36,10 +36,10 @@ unzip np_normal_n50.zip -d instances/            # -> instances/np_normal_n50/..
 
 | Set | Generator | Parameters | Instances |
 |---|---|---|---|
-| `np_normal_n50` | NP-controlled | β ∈ [0, 1) × w ∈ [0, 1), 10 × 10 cells | 10,000 |
+| `np_normal_n50` | NP-controlled, base entries N(0, 1) | β ∈ [0, 1) × w ∈ [0, 1), 10 × 10 cells | 10,000 |
 | `np_uniform_n50` | NP-controlled, base entries U(−1, 1) | β ∈ [0, 1) × w ∈ [0, 1), 10 × 10 cells | 10,000 |
 | `np_laplace_n50` | NP-controlled, base entries Laplace(0, 1) | β ∈ [0, 1) × w ∈ [0, 1), 10 × 10 cells | 10,000 |
-| `cycles_normal_n50` | cycle-controlled | β ∈ [0, 1) × α ∈ [0, 0.5), 10 × 5 cells | 5,000 |
+| `cycles_normal_n50` | cycle-controlled, base entries N(0, 1) | β ∈ [0, 1) × α ∈ [0, 0.5), 10 × 5 cells | 5,000 |
 | `uniform_n50` | reference set, not part of MaiLOLIB (see below) | – | 100 |
 
 All instances have size n = 50. In the generated sets, the entries of the base matrix are
