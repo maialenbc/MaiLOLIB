@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these instances or this code, please cite them as below. Until the accompanying paper is published, cite this Zenodo record."
+title: "MaiLOLIB: a benchmark of structurally diverse instances of the linear ordering problem"
+type: dataset
+license:
+  - GPL-3.0-or-later # code
+  - CC-BY-SA-4.0     # instances and results
+authors:
+  - family-names: Beristain-Cortés
+    given-names: Maialen
+    affiliation: Basque Center for Applied Mathematics (BCAM)
+  - family-names: Hernando
+    given-names: Leticia
+    affiliation: University of the Basque Country (EHU)
+  - family-names: Lozano
+    given-names: Jose A.
+    affiliation: Basque Center for Applied Mathematics (BCAM) and University of the Basque Country (EHU)
+doi: "10.5281/zenodo.25304420"
+version: "1.0"
+repository-code: "https://github.com/maialenbc/MaiLOLIB"
+url: "https://doi.org/10.5281/zenodo.25304420"
+# TODO when available: date-released (Zenodo publication date)
+# TODO when the paper is available (arXiv preprint, then journal version): add it as
+# preferred-citation, e.g.
+# preferred-citation:
+#   type: article
+#   title: "Structural Diversity of Linear Ordering Problem Instances: Analysis, Generation and Hardness"
+#   authors: (same three authors)
+#   year: ...
+#   journal / doi / url: ...

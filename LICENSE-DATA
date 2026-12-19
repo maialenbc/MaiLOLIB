@@ -1,0 +1,12 @@
+The instances (instances/) and the result tables (results/) are licensed under the
+Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Copyright (c) 2026 Maialen Beristain-Cortés, Leticia Hernando, Jose A. Lozano
+
+You may share and adapt them for any purpose, provided you give appropriate credit
+by citing the paper (see CITATION.cff) and distribute any adapted material under the
+same license.
+
+The file results/lolib_indicators.csv contains indicators computed from the LOLIB
+library (https://www.uv.es/rmarti/paper/lop.html), which is not redistributed here.
