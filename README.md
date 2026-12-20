@@ -156,16 +156,27 @@ instance files with n ≥ 3 are skipped with a warning. The table has the column
 | `exact_status`, `exact_time`, `exact_t_best` | `optimal` or `feasible_timelimit`; time to prove optimality; time to find the best solution |
 | `ls_best`, `ls_t_best`, `ls_start_best` | local search: best value, time and start in which it was found |
 | `ls_starts_total`, `ls_stopped` | number of starts; `optimum` (reached the proven optimum) or `timelimit` |
-| `bks`, `bks_source` | best known value, max(`exact_obj`, `ls_best`), and the method that found it (`exact`, `ls` or `both`) |
+| `bks`, `bks_source` | best known value of the 1 h runs, max(`exact_obj`, `ls_best`), and the method that found it (`exact`, `ls` or `both`) |
 
 Both methods were run with 1 thread and a time limit of 3600 s per instance, on the
-Hyperion cluster of the Donostia International Physics Center (DIPC); they are described
-in the paper (Section *Algorithm performance*). Times are in seconds.
+Hyperion cluster of the Donostia International Physics Center (DIPC). Times are in seconds.
 
-`results/<set>_solutions.csv` has the best known solution of every instance: its objective
-`value`, the method that found it (`found_by`: `exact`, `ls` or `both`), whether it is
-optimal (`proven_optimal`: the exact method proved optimality within 3600 s) and the
-`permutation` (0-indexed, space-separated).
+**Runs of 10 h.** The 3,163 instances of `np_normal_n50` not solved to optimality in 1 h
+were run again with the exact method, under the same conditions but with a time limit
+of 36,000 s (10 h). `results/np_normal_n50_exact_10h.csv` has one row per instance of
+this run, with the columns `instance_id` and `exact_*` of the table above. The other sets
+were only run for 1 h.
+
+`results/<set>_solutions.csv` has the best known solution of every instance over all the
+runs:
+
+| Columns | Meaning |
+|---|---|
+| `instance_id` | name of the instance file |
+| `value` | objective value of the solution |
+| `found_by` | method that found it in the 1 h runs (`exact`, `ls` or `both`), or `exact_10h` if the 10 h run found a better one (by more than 10⁻⁵) |
+| `proven_optimal`, `proven_by` | whether the solution is a proven optimum, and the run that proved it (`exact_1h`, `exact_10h`, or empty if not proven) |
+| `permutation` | the best known solution (BKS), 0-indexed and space-separated |
 
 **Reference sets.** `results/lolib_indicators.csv` and
 `results/uniform_n50_indicators.csv` have the indicators of the LOLIB instances
