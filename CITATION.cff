@@ -16,7 +16,7 @@ authors:
     given-names: Jose A.
     affiliation: Basque Center for Applied Mathematics (BCAM) and University of the Basque Country (EHU)
 doi: "10.5281/zenodo.25304420"
-version: "1.0"
+version: "1.1"
 repository-code: "https://github.com/maialenbc/MaiLOLIB"
 url: "https://doi.org/10.5281/zenodo.25304420"
 # TODO when available: date-released (Zenodo publication date)
