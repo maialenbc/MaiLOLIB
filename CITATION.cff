@@ -19,12 +19,4 @@ doi: "10.5281/zenodo.25304420"
 version: "1.1"
 repository-code: "https://github.com/maialenbc/MaiLOLIB"
 url: "https://doi.org/10.5281/zenodo.25304420"
-# TODO when available: date-released (Zenodo publication date)
-# TODO when the paper is available (arXiv preprint, then journal version): add it as
-# preferred-citation, e.g.
-# preferred-citation:
-#   type: article
-#   title: "Structural Diversity of Linear Ordering Problem Instances: Analysis, Generation and Hardness"
-#   authors: (same three authors)
-#   year: ...
-#   journal / doi / url: ...
+
